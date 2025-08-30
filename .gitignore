@@ -1,0 +1,16 @@
+!.eslintrc.js
+!jest.config.js
+!jest.setup.js
+node_modules
+coverage
+dist
+build
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# Mac files
+.DS_Store
+.pytest_cache
+__pycache__
